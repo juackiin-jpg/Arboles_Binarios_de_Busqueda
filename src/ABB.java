@@ -9,9 +9,9 @@ public class ABB {
         char la = Character.toLowerCase(a);
         char lb = Character.toLowerCase(b);
         if (la != lb) {
-            return Character.compare(la, lb);
+            return la - lb;
         }
-        return Character.compare(a, b);
+        return a - b;
     }
 
     public Nodo insertar(Nodo n, char v) {
